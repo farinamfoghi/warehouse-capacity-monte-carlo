@@ -1,0 +1,4 @@
+scenario_id,min_due_week_fill_pct,max_ending_backlog_qty,decision_week,max_first_year_cash_usd
+Low,0.95,1200,2025-12-29,410000
+Base,0.95,1700,2025-12-29,430000
+High,0.95,2450,2025-12-29,490000

@@ -1,0 +1,12 @@
+option_id,stage,effective_week,added_hours,added_limit_orders,one_time_cost_usd,weekly_fixed_usd,internal_variable_usd,outsourcing_fee_per_order_usd,outsourcing_cap_qty,cost_id,cost_type
+A,Operations,1,0,0,0,0,0.82,0.0,0,A-variable,common
+B,Packing,3,62,0,0,0,0.0,0.0,0,B-packing,overtime
+B,Loading,3,9,0,0,0,0.0,0.0,0,B-loading,overtime
+B,Admin,3,0,0,9500,265,0.0,0.0,0,B-setup,setup
+C,Standard,5,0,0,0,0,0.0,5.25,535,C-unit,vendor
+C,Admin,5,0,0,14500,230,0.0,0.0,0,C-setup,setup
+D,Picking,10,13,280,0,0,0.0,0.0,0,D-picking,regular
+D,Packing,10,99,920,0,0,0.0,0.0,0,D-packing,regular
+D,Loading,10,34,590,0,0,0.0,0.0,0,D-loading,regular
+D,Facility,10,0,0,182000,415,0.0,0.0,0,D-capex,capex
+D,Admin,10,0,0,12000,0,0.0,0.0,0,D-training,setup
