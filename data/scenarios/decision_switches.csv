@@ -1,0 +1,12 @@
+scenario,parameter,lower,upper,from_option,to_option
+Base,bulky_share,0.3400056195770254,0.3900056195770254,C,None
+Base,demand_multiplier,0.9,0.92,A,C
+Base,demand_multiplier,1.04,1.06,C,None
+Base,outsource_cap,268.0,401.0,D,C
+Base,productivity,0.9,0.95,None,C
+High,demand_multiplier,0.9,0.92,C,None
+High,expansion_delay,3.0,4.0,D,None
+Low,bulky_share,0.24998626083661316,0.29998626083661317,A,C
+Low,demand_multiplier,1.0,1.02,A,C
+Low,demand_multiplier,1.16,1.18,C,None
+Low,productivity,0.95,1.0,C,A

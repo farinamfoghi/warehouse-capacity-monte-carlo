@@ -1,0 +1,4 @@
+scenario,compared,unit_price_usd,max_feasible_price
+Low,C vs B,5.7142757009345795,15.0
+Low,C vs D,13.955552959501556,15.0
+Base,C vs D,13.955552959501556,15.0

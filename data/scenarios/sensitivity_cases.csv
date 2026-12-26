@@ -1,0 +1,793 @@
+scenario,parameter,value,decision,option,annual_service,peak_backlog,incremental_cost,feasible,violations
+Low,demand_multiplier,0.8,A,A,0.9999039866861538,9,0.0,True,
+Low,demand_multiplier,0.8,A,B,0.9999039866861538,9,151225.0,True,
+Low,demand_multiplier,0.8,A,C,0.9999039866861538,9,139302.4,True,
+Low,demand_multiplier,0.8,A,D,0.9999039866861538,9,362861.0,True,
+Low,demand_multiplier,0.8200000000000001,A,A,0.9994796165814972,50,0.0,True,
+Low,demand_multiplier,0.8200000000000001,A,B,0.9994796165814972,50,151225.0,True,
+Low,demand_multiplier,0.8200000000000001,A,C,0.9994796165814972,50,139302.4,True,
+Low,demand_multiplier,0.8200000000000001,A,D,0.9994796165814972,50,362861.0,True,
+Low,demand_multiplier,0.8400000000000001,A,A,0.9988417459156304,93,0.0,True,
+Low,demand_multiplier,0.8400000000000001,A,B,0.9988417459156304,93,151225.0,True,
+Low,demand_multiplier,0.8400000000000001,A,C,0.9990551085101195,93,139302.4,True,
+Low,demand_multiplier,0.8400000000000001,A,D,0.9990551085101195,93,362861.0,True,
+Low,demand_multiplier,0.86,A,A,0.9979258465324917,135,0.0,True,
+Low,demand_multiplier,0.86,A,B,0.9979258465324917,135,151225.0,True,
+Low,demand_multiplier,0.86,A,C,0.9986602357984995,135,139302.4,True,
+Low,demand_multiplier,0.86,A,D,0.9986602357984995,135,362861.0,True,
+Low,demand_multiplier,0.88,A,A,0.9970323531693692,178,0.0,True,
+Low,demand_multiplier,0.88,A,B,0.9970323531693692,178,151225.0,True,
+Low,demand_multiplier,0.88,A,C,0.9982737217782606,178,139302.4,True,
+Low,demand_multiplier,0.88,A,D,0.9982737217782606,178,362861.0,True,
+Low,demand_multiplier,0.9,A,A,0.9953914428766499,219,0.0,True,
+Low,demand_multiplier,0.9,A,B,0.9959414352905477,219,151225.0,True,
+Low,demand_multiplier,0.9,A,C,0.9979233045061447,219,139302.4,True,
+Low,demand_multiplier,0.9,A,D,0.9979233045061447,219,362861.0,True,
+Low,demand_multiplier,0.92,A,A,0.9920964749536179,262,0.0,True,
+Low,demand_multiplier,0.92,A,B,0.9946382189239332,262,151225.0,True,
+Low,demand_multiplier,0.92,A,C,0.997569573283859,262,139302.4,True,
+Low,demand_multiplier,0.92,A,D,0.997569573283859,262,362861.0,True,
+Low,demand_multiplier,0.9400000000000001,A,A,0.9880791334900992,377,0.0,True,
+Low,demand_multiplier,0.9400000000000001,A,B,0.9933994897542286,305,151225.0,True,
+Low,demand_multiplier,0.9400000000000001,A,C,0.997230872592902,305,139302.4,True,
+Low,demand_multiplier,0.9400000000000001,A,D,0.997230872592902,305,362861.0,True,
+Low,demand_multiplier,0.96,A,A,0.9829574246775068,538,0.0,True,
+Low,demand_multiplier,0.96,A,B,0.9922210467359512,346,151225.0,True,
+Low,demand_multiplier,0.96,A,C,0.9969239796235876,346,139302.4,True,
+Low,demand_multiplier,0.96,A,D,0.9969239796235876,346,362861.0,True,
+Low,demand_multiplier,0.98,A,A,0.9759122180614822,700,0.0,True,
+Low,demand_multiplier,0.98,A,B,0.9904815814682574,395,151225.0,True,
+Low,demand_multiplier,0.98,A,C,0.9966036749978229,390,139302.4,True,
+Low,demand_multiplier,0.98,A,D,0.9966036749978229,390,362861.0,True,
+Low,demand_multiplier,1.0,A,A,0.9648380159082375,883,0.0,True,
+Low,demand_multiplier,1.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,demand_multiplier,1.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,demand_multiplier,1.0,A,D,0.9956559587614788,431,362861.0,True,
+Low,demand_multiplier,1.02,C,A,0.9493699482905769,1095,0.0,False,Annual service below target
+Low,demand_multiplier,1.02,C,B,0.9807637598942384,595,151462.8,True,
+Low,demand_multiplier,1.02,C,C,0.9946700804926619,474,139540.2,True,
+Low,demand_multiplier,1.02,C,D,0.9946700804926619,474,363098.8,True,
+Low,demand_multiplier,1.04,C,A,0.9325789218864116,1309,0.0,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.04,C,B,0.9742657618105874,757,151798.18,True,
+Low,demand_multiplier,1.04,C,C,0.9933530826105152,517,139875.58000000002,True,
+Low,demand_multiplier,1.04,C,D,0.9935172040275396,517,363434.18,True,
+Low,demand_multiplier,1.06,C,A,0.9142116408080451,1559,0.0,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.06,C,B,0.9666186262590478,918,152131.1,True,
+Low,demand_multiplier,1.06,C,C,0.9910467709599762,558,140208.5,True,
+Low,demand_multiplier,1.06,C,D,0.9916345279023518,558,363767.1,True,
+Low,demand_multiplier,1.08,C,A,0.8918478948033886,1841,0.0,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.08,C,B,0.9580383107851814,1077,152464.02,True,
+Low,demand_multiplier,1.08,C,C,0.9881148059173094,601,140541.42,True,
+Low,demand_multiplier,1.08,C,D,0.9893633834871666,601,364100.02,True,
+Low,demand_multiplier,1.1,C,A,0.8302570428818595,2484,0.0,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.1,C,B,0.9483819410500508,1239,153065.9,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.1,C,C,0.9824965668133044,644,141143.3,True,
+Low,demand_multiplier,1.1,C,D,0.9857241502378015,644,364701.9,True,
+Low,demand_multiplier,1.12,C,A,0.7487045842477444,3397,0.0,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.12,C,B,0.9369970738844184,1399,153680.08,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.12,C,C,0.976469153864911,686,141966.58000000002,True,
+Low,demand_multiplier,1.12,C,D,0.9787018410143867,686,365525.18,True,
+Low,demand_multiplier,1.1400000000000001,C,A,0.49033919494538897,5362,0.0,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.1400000000000001,C,B,0.9244802778838308,1561,155038.0,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.1400000000000001,C,C,0.9689851101578817,728,143617.24,True,
+Low,demand_multiplier,1.1400000000000001,C,D,0.9659682140424162,728,367175.84,True,
+Low,demand_multiplier,1.16,C,A,0.27191730429664507,7657,0.0,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.16,C,B,0.9107416127133608,1784,156645.2,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.16,C,C,0.958762507357269,785,145535.22,True,
+Low,demand_multiplier,1.16,C,D,0.9520968216597999,785,369093.82,True,
+Low,demand_multiplier,1.18,None,A,0.1715149498777683,9956,0.0,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.18,None,B,0.8956184634968394,2048,158234.36,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.18,None,C,0.9436938565911096,912,147455.66,False,Annual service below target
+Low,demand_multiplier,1.18,None,D,0.9376762957283997,983,371014.26,False,Annual service below target
+Low,demand_multiplier,1.2,None,A,0.12057721166087038,12287,0.0,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.2,None,B,0.8782208567141039,2368,159794.0,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.2,None,C,0.9257789441492955,1079,149142.4,False,Annual service below target
+Low,demand_multiplier,1.2,None,D,0.9213197067002354,1364,372936.34,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.22,None,A,0.09031192942937691,14631,0.0,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.22,None,B,0.8589916683572463,2734,161341.34,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.22,None,C,0.9056026974655297,1318,150729.1,False,Annual service below target; Backlog exceeds limit
+Low,demand_multiplier,1.22,None,D,0.9023078160742642,1748,374858.42,False,Annual service below target; Backlog exceeds limit
+Low,bulky_share,0.14998626083661315,A,A,0.9824872836513843,648,0.0,True,
+Low,bulky_share,0.14998626083661315,A,B,0.9882480456081658,448,151225.0,True,
+Low,bulky_share,0.14998626083661315,A,C,0.9975079370498071,292,139302.4,True,
+Low,bulky_share,0.14998626083661315,A,D,0.9975079370498071,292,362861.0,True,
+Low,bulky_share,0.19998626083661314,A,A,0.9760010924111563,758,0.0,True,
+Low,bulky_share,0.19998626083661314,A,B,0.9876250298706175,448,151225.0,True,
+Low,bulky_share,0.19998626083661314,A,C,0.9968849213122589,365,139302.4,True,
+Low,bulky_share,0.19998626083661314,A,D,0.9968849213122589,365,362861.0,True,
+Low,bulky_share,0.24998626083661316,A,A,0.9648294814460793,883,0.0,True,
+Low,bulky_share,0.24998626083661316,A,B,0.9863960673198375,448,151225.0,True,
+Low,bulky_share,0.24998626083661316,A,C,0.9956559587614788,431,139302.4,True,
+Low,bulky_share,0.24998626083661316,A,D,0.9956559587614788,431,362861.0,True,
+Low,bulky_share,0.29998626083661317,C,A,0.9440139282422422,1073,0.0,False,Annual service below target
+Low,bulky_share,0.29998626083661317,C,B,0.9845696924179839,493,151607.94,True,
+Low,bulky_share,0.29998626083661317,C,C,0.9937527737002014,493,139685.34,True,
+Low,bulky_share,0.29998626083661317,C,D,0.9937527737002014,493,363243.94,True,
+Low,bulky_share,0.34998626083661316,C,A,0.9199467449561328,1331,0.0,False,Annual service below target; Backlog exceeds limit
+Low,bulky_share,0.34998626083661316,C,B,0.9825299559621753,551,152050.74,True,
+Low,bulky_share,0.34998626083661316,C,C,0.9899549380398047,551,140128.14,True,
+Low,bulky_share,0.34998626083661316,C,D,0.9899549380398047,551,363686.74,True,
+Low,overtime_multiplier,0.7,A,A,0.9648380159082375,883,0.0,True,
+Low,overtime_multiplier,0.7,A,B,0.9863960673198375,448,112682.49999999996,True,
+Low,overtime_multiplier,0.7,A,C,0.9956559587614788,431,139302.4,True,
+Low,overtime_multiplier,0.7,A,D,0.9956559587614788,431,362861.0,True,
+Low,overtime_multiplier,0.85,A,A,0.9648380159082375,883,0.0,True,
+Low,overtime_multiplier,0.85,A,B,0.9863960673198375,448,131953.7499999999,True,
+Low,overtime_multiplier,0.85,A,C,0.9956559587614788,431,139302.4,True,
+Low,overtime_multiplier,0.85,A,D,0.9956559587614788,431,362861.0,True,
+Low,overtime_multiplier,1.0,A,A,0.9648380159082375,883,0.0,True,
+Low,overtime_multiplier,1.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,overtime_multiplier,1.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,overtime_multiplier,1.0,A,D,0.9956559587614788,431,362861.0,True,
+Low,overtime_multiplier,1.2,A,A,0.9648380159082375,883,0.0,True,
+Low,overtime_multiplier,1.2,A,B,0.9863960673198375,448,176919.99999999985,True,
+Low,overtime_multiplier,1.2,A,C,0.9956559587614788,431,139302.4,True,
+Low,overtime_multiplier,1.2,A,D,0.9956559587614788,431,362861.0,True,
+Low,overtime_multiplier,1.5,A,A,0.9648380159082375,883,0.0,True,
+Low,overtime_multiplier,1.5,A,B,0.9863960673198375,448,215462.5,True,
+Low,overtime_multiplier,1.5,A,C,0.9956559587614788,431,139302.4,True,
+Low,overtime_multiplier,1.5,A,D,0.9956559587614788,431,362861.0,True,
+Low,productivity,0.9,C,A,0.8239767179872325,2072,0.0,False,Annual service below target; Backlog exceeds limit
+Low,productivity,0.9,C,B,0.9781688457993377,674,152783.82,True,
+Low,productivity,0.9,C,C,0.9820605605434746,674,140861.22,True,
+Low,productivity,0.9,C,D,0.9784419485884,674,364419.82,True,
+Low,productivity,0.95,C,A,0.9341992967603182,1158,0.0,False,Annual service below target
+Low,productivity,0.95,C,B,0.98326391970778,553,151780.14,True,
+Low,productivity,0.95,C,C,0.9913716587580651,553,139857.54,True,
+Low,productivity,0.95,C,D,0.9913716587580651,553,363416.14,True,
+Low,productivity,1.0,A,A,0.9648380159082375,883,0.0,True,
+Low,productivity,1.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,productivity,1.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,productivity,1.0,A,D,0.9956559587614788,431,362861.0,True,
+Low,productivity,1.05,A,A,0.9781176390263886,731,0.0,True,
+Low,productivity,1.05,A,B,0.9880944252893182,448,151225.0,True,
+Low,productivity,1.05,A,C,0.9973543167309596,310,139302.4,True,
+Low,productivity,1.05,A,D,0.9973543167309596,310,362861.0,True,
+Low,productivity,1.1,A,A,0.9848513296692043,602,0.0,True,
+Low,productivity,1.1,A,B,0.9891270952104598,448,151225.0,True,
+Low,productivity,1.1,A,C,0.9983869866521012,189,139302.4,True,
+Low,productivity,1.1,A,D,0.9983869866521012,189,362861.0,True,
+Low,outsource_price,2.8875,A,A,0.9648380159082375,883,0.0,True,
+Low,outsource_price,2.8875,A,B,0.9863960673198375,448,151225.0,True,
+Low,outsource_price,2.8875,A,C,0.9956559587614788,431,78633.4,True,
+Low,outsource_price,2.8875,A,D,0.9956559587614788,431,362861.0,True,
+Low,outsource_price,3.9375,A,A,0.9648380159082375,883,0.0,True,
+Low,outsource_price,3.9375,A,B,0.9863960673198375,448,151225.0,True,
+Low,outsource_price,3.9375,A,C,0.9956559587614788,431,105597.4,True,
+Low,outsource_price,3.9375,A,D,0.9956559587614788,431,362861.0,True,
+Low,outsource_price,5.25,A,A,0.9648380159082375,883,0.0,True,
+Low,outsource_price,5.25,A,B,0.9863960673198375,448,151225.0,True,
+Low,outsource_price,5.25,A,C,0.9956559587614788,431,139302.4,True,
+Low,outsource_price,5.25,A,D,0.9956559587614788,431,362861.0,True,
+Low,outsource_price,6.5625,A,A,0.9648380159082375,883,0.0,True,
+Low,outsource_price,6.5625,A,B,0.9863960673198375,448,151225.0,True,
+Low,outsource_price,6.5625,A,C,0.9956559587614788,431,173007.4,True,
+Low,outsource_price,6.5625,A,D,0.9956559587614788,431,362861.0,True,
+Low,outsource_price,8.137500000000001,A,A,0.9648380159082375,883,0.0,True,
+Low,outsource_price,8.137500000000001,A,B,0.9863960673198375,448,151225.0,True,
+Low,outsource_price,8.137500000000001,A,C,0.9956559587614788,431,213453.40000000005,True,
+Low,outsource_price,8.137500000000001,A,D,0.9956559587614788,431,362861.0,True,
+Low,outsource_cap,268.0,A,A,0.9648380159082375,883,0.0,True,
+Low,outsource_cap,268.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,outsource_cap,268.0,A,C,0.9924726043764722,431,82527.52,True,
+Low,outsource_cap,268.0,A,D,0.9956559587614788,431,362861.0,True,
+Low,outsource_cap,401.0,A,A,0.9648380159082375,883,0.0,True,
+Low,outsource_cap,401.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,outsource_cap,401.0,A,C,0.9952548390400437,431,110808.64,True,
+Low,outsource_cap,401.0,A,D,0.9956559587614788,431,362861.0,True,
+Low,outsource_cap,535.0,A,A,0.9648380159082375,883,0.0,True,
+Low,outsource_cap,535.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,outsource_cap,535.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,outsource_cap,535.0,A,D,0.9956559587614788,431,362861.0,True,
+Low,outsource_cap,696.0,A,A,0.9648380159082375,883,0.0,True,
+Low,outsource_cap,696.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,outsource_cap,696.0,A,C,0.9956559587614788,431,173537.44,True,
+Low,outsource_cap,696.0,A,D,0.9956559587614788,431,362861.0,True,
+Low,outsource_cap,856.0,A,A,0.9648380159082375,883,0.0,True,
+Low,outsource_cap,856.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,outsource_cap,856.0,A,C,0.9956559587614788,431,207559.84,True,
+Low,outsource_cap,856.0,A,D,0.9956559587614788,431,362861.0,True,
+Low,expansion_capex_multiplier,0.65,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_capex_multiplier,0.65,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_capex_multiplier,0.65,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_capex_multiplier,0.65,A,D,0.9956559587614788,431,299161.0,True,
+Low,expansion_capex_multiplier,0.85,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_capex_multiplier,0.85,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_capex_multiplier,0.85,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_capex_multiplier,0.85,A,D,0.9956559587614788,431,335561.0,True,
+Low,expansion_capex_multiplier,1.0,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_capex_multiplier,1.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_capex_multiplier,1.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_capex_multiplier,1.0,A,D,0.9956559587614788,431,362861.0,True,
+Low,expansion_capex_multiplier,1.2,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_capex_multiplier,1.2,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_capex_multiplier,1.2,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_capex_multiplier,1.2,A,D,0.9956559587614788,431,399261.0,True,
+Low,expansion_capex_multiplier,1.5,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_capex_multiplier,1.5,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_capex_multiplier,1.5,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_capex_multiplier,1.5,A,D,0.9956559587614788,431,453861.0,False,Cash exceeds budget
+Low,expansion_delay,1.0,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_delay,1.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_delay,1.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_delay,1.0,A,D,1.0,0,398204.0,True,
+Low,expansion_delay,2.0,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_delay,2.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_delay,2.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_delay,2.0,A,D,0.996321646809818,431,394277.0,True,
+Low,expansion_delay,3.0,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_delay,3.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_delay,3.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_delay,3.0,A,D,0.9956559587614788,431,390350.0,True,
+Low,expansion_delay,4.0,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_delay,4.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_delay,4.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_delay,4.0,A,D,0.9956559587614788,431,386423.0,True,
+Low,expansion_delay,6.0,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_delay,6.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_delay,6.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_delay,6.0,A,D,0.9956559587614788,431,378569.0,True,
+Low,expansion_delay,8.0,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_delay,8.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_delay,8.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_delay,8.0,A,D,0.9956559587614788,431,370715.0,True,
+Low,expansion_delay,10.0,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_delay,10.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_delay,10.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_delay,10.0,A,D,0.9956559587614788,431,362861.0,True,
+Low,expansion_delay,14.0,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_delay,14.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_delay,14.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_delay,14.0,A,D,0.9956559587614788,431,347153.0,True,
+Low,expansion_delay,18.0,A,A,0.9648380159082375,883,0.0,True,
+Low,expansion_delay,18.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,expansion_delay,18.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,expansion_delay,18.0,A,D,0.9956559587614788,431,331445.0,True,
+Low,implementation_shift,-2.0,A,A,0.9648380159082375,883,0.0,True,
+Low,implementation_shift,-2.0,A,B,0.9907401085583587,448,156894.0,True,
+Low,implementation_shift,-2.0,A,C,0.9956559587614788,431,144502.5,True,
+Low,implementation_shift,-2.0,A,D,0.9956559587614788,431,370715.0,True,
+Low,implementation_shift,0.0,A,A,0.9648380159082375,883,0.0,True,
+Low,implementation_shift,0.0,A,B,0.9863960673198375,448,151225.0,True,
+Low,implementation_shift,0.0,A,C,0.9956559587614788,431,139302.4,True,
+Low,implementation_shift,0.0,A,D,0.9956559587614788,431,362861.0,True,
+Low,implementation_shift,2.0,A,A,0.9648380159082375,883,0.0,True,
+Low,implementation_shift,2.0,A,B,0.9863960673198375,448,145556.0,True,
+Low,implementation_shift,2.0,A,C,0.9956559587614788,431,134102.3,True,
+Low,implementation_shift,2.0,A,D,0.9956559587614788,431,355007.0,True,
+Low,implementation_shift,5.0,A,A,0.9648380159082375,883,0.0,True,
+Low,implementation_shift,5.0,A,B,0.9863960673198375,448,137052.5,True,
+Low,implementation_shift,5.0,A,C,0.9956559587614788,431,126302.15,True,
+Low,implementation_shift,5.0,A,D,0.9956559587614788,431,343226.0,True,
+Low,implementation_shift,9.0,A,A,0.9648380159082375,883,0.0,True,
+Low,implementation_shift,9.0,A,B,0.9863960673198375,448,125714.5,True,
+Low,implementation_shift,9.0,A,C,0.9956559587614788,431,115901.95,True,
+Low,implementation_shift,9.0,A,D,0.9956559587614788,431,327518.0,True,
+Base,demand_multiplier,0.8,A,A,0.9965925638287545,225,0.0,True,
+Base,demand_multiplier,0.8,A,B,0.9965925638287545,225,151225.0,True,
+Base,demand_multiplier,0.8,A,C,0.9978157460440734,225,139302.4,True,
+Base,demand_multiplier,0.8,A,D,0.9978157460440734,225,362861.0,True,
+Base,demand_multiplier,0.8200000000000001,A,A,0.9933040365199932,272,0.0,True,
+Base,demand_multiplier,0.8200000000000001,A,B,0.9953876460894436,272,151225.0,True,
+Base,demand_multiplier,0.8200000000000001,A,C,0.9974239008959521,272,139302.4,True,
+Base,demand_multiplier,0.8200000000000001,A,D,0.9974239008959521,272,362861.0,True,
+Base,demand_multiplier,0.8400000000000001,A,A,0.9889796974963944,320,0.0,True,
+Base,demand_multiplier,0.8400000000000001,A,B,0.9939813616360341,318,151225.0,True,
+Base,demand_multiplier,0.8400000000000001,A,C,0.9970600199696756,318,139302.4,True,
+Base,demand_multiplier,0.8400000000000001,A,D,0.9970600199696756,318,362861.0,True,
+Base,demand_multiplier,0.86,A,A,0.9828789698485656,496,0.0,True,
+Base,demand_multiplier,0.86,A,B,0.9926404854570574,365,151225.0,True,
+Base,demand_multiplier,0.86,A,C,0.996704021094265,365,139302.4,True,
+Base,demand_multiplier,0.86,A,D,0.996704021094265,365,362861.0,True,
+Base,demand_multiplier,0.88,A,A,0.9730659936106748,685,0.0,True,
+Base,demand_multiplier,0.88,A,B,0.990804313677039,411,151225.0,True,
+Base,demand_multiplier,0.88,A,C,0.9958081084420284,411,139302.4,True,
+Base,demand_multiplier,0.88,A,D,0.9958081084420284,411,362861.0,True,
+Base,demand_multiplier,0.9,A,A,0.9574233075894205,919,0.0,True,
+Base,demand_multiplier,0.9,A,B,0.9873926737714113,457,151332.42,True,
+Base,demand_multiplier,0.9,A,C,0.9947189023600984,457,139409.82,True,
+Base,demand_multiplier,0.9,A,D,0.9947189023600984,457,362968.42,True,
+Base,demand_multiplier,0.92,C,A,0.9389529485253153,1152,0.0,False,Annual service below target
+Base,demand_multiplier,0.92,C,B,0.9817753617071565,524,151699.78,True,
+Base,demand_multiplier,0.92,C,C,0.993331419985481,504,139777.18,True,
+Base,demand_multiplier,0.92,C,D,0.993331419985481,504,363335.78,True,
+Base,demand_multiplier,0.9400000000000001,C,A,0.9187940977213768,1434,0.0,False,Annual service below target
+Base,demand_multiplier,0.9400000000000001,C,B,0.9756027032832664,701,152065.5,True,
+Base,demand_multiplier,0.9400000000000001,C,C,0.9911598010542144,551,140142.9,True,
+Base,demand_multiplier,0.9400000000000001,C,D,0.991168062922388,551,363701.5,True,
+Base,demand_multiplier,0.96,C,A,0.890967042567994,1767,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,0.96,C,B,0.9670911061853835,878,152437.78,True,
+Base,demand_multiplier,0.96,C,C,0.9876632096688077,597,140515.18,True,
+Base,demand_multiplier,0.96,C,D,0.9881485915834776,597,364073.78,True,
+Base,demand_multiplier,0.98,C,A,0.8008099155215317,2644,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,0.98,C,B,0.9581015326581396,1054,153238.1,True,
+Base,demand_multiplier,0.98,C,C,0.9825178704452158,643,141315.5,True,
+Base,demand_multiplier,0.98,C,D,0.9828586372497742,643,364874.1,True,
+Base,demand_multiplier,1.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,demand_multiplier,1.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,demand_multiplier,1.0,C,D,0.9715761270531589,690,366120.5,True,
+Base,demand_multiplier,1.02,C,A,0.32360062126933853,6615,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.02,C,B,0.9343099037641612,1408,156370.5,False,Annual service below target
+Base,demand_multiplier,1.02,C,C,0.9664773419417713,737,144672.58000000002,True,
+Base,demand_multiplier,1.02,C,D,0.9559020587160434,737,368231.18,True,
+Base,demand_multiplier,1.04,C,A,0.18254726843693062,9133,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.04,C,B,0.920457600286747,1584,158156.46,False,Annual service below target
+Base,demand_multiplier,1.04,C,C,0.9517682726485259,874,146776.7,True,
+Base,demand_multiplier,1.04,C,D,0.9399250276292601,920,370335.3,False,Annual service below target
+Base,demand_multiplier,1.06,None,A,0.12084224716466899,11691,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.06,None,B,0.9046464261641708,1849,159917.82,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.06,None,C,0.9327726167101369,1045,148788.98,False,Annual service below target
+Base,demand_multiplier,1.06,None,D,0.9219954283034903,1330,372447.62,False,Annual service below target
+Base,demand_multiplier,1.08,None,A,0.08637749525398378,14273,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.08,None,B,0.8875481792555946,2140,161670.16,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.08,None,C,0.9099910832422482,1234,150545.42,False,Annual service below target
+Base,demand_multiplier,1.08,None,D,0.9007866881435885,1755,374564.86,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.1,None,A,0.06473931307141093,16849,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.1,None,B,0.8663772106322143,2530,163368.38,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.1,None,C,0.8846058808994317,1440,152289.56,False,Annual service below target
+Base,demand_multiplier,1.1,None,D,0.8762116559003141,2173,376677.18,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.12,None,A,0.050708659233372165,19424,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.12,None,B,0.843893881400122,2938,165063.32,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.12,None,C,0.8510290120374993,1818,154009.1,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.12,None,D,0.8479502967770567,2596,378788.68,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.1400000000000001,None,A,0.04146740241160842,21993,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.1400000000000001,None,B,0.8228353430070168,3394,166713.98,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.1400000000000001,None,C,0.7809046937802303,2326,155617.94,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.1400000000000001,None,D,0.8146058995844404,3014,380895.26,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.16,None,A,0.03518203607246629,24575,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.16,None,B,0.79507384545345,4009,168244.1,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.16,None,C,0.4910287481756223,4086,156220.64,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.16,None,D,0.777834313029739,3438,383012.5,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.18,None,A,0.030780874658593572,27153,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.18,None,B,0.7554312415676725,4863,169612.68,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.18,None,C,0.18795616835038995,6588,156250.98,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.18,None,D,0.7356477672842147,3858,385126.46,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.2,None,A,0.02723919233756148,29732,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.2,None,B,0.7039088791095004,5721,170983.72,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.2,None,C,0.07035335231685219,9136,156232.12,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.2,None,D,0.6787535594097851,4280,386880.44,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.22,None,A,0.02457127579665678,32300,0.0,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.22,None,B,0.5119227978153208,7435,171644.64,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.22,None,C,0.03531006913058424,11673,156218.18,False,Annual service below target; Backlog exceeds limit
+Base,demand_multiplier,1.22,None,D,0.6103288476962837,4701,388581.12,False,Annual service below target; Backlog exceeds limit
+Base,bulky_share,0.19000561957702541,C,A,0.911194812254883,1697,0.0,False,Annual service below target
+Base,bulky_share,0.19000561957702541,C,B,0.9510270648079835,1231,152158.98,True,
+Base,bulky_share,0.19000561957702541,C,C,0.9910612355842038,561,140236.38,True,
+Base,bulky_share,0.19000561957702541,C,D,0.9926299848561333,561,363794.98,True,
+Base,bulky_share,0.24000561957702543,C,A,0.8650797965285598,2143,0.0,False,Annual service below target; Backlog exceeds limit
+Base,bulky_share,0.24000561957702543,C,B,0.9492175668854114,1231,152749.38,False,Annual service below target
+Base,bulky_share,0.24000561957702543,C,C,0.9843513377082281,628,140826.78,True,
+Base,bulky_share,0.24000561957702543,C,D,0.9876130936201608,628,364385.38,True,
+Base,bulky_share,0.2900056195770254,C,A,0.6388692579505301,4091,0.0,False,Annual service below target; Backlog exceeds limit
+Base,bulky_share,0.2900056195770254,C,B,0.9475478585019221,1231,154485.32,False,Annual service below target
+Base,bulky_share,0.2900056195770254,C,C,0.9761270531588553,690,142562.72,True,
+Base,bulky_share,0.2900056195770254,C,D,0.9717392148487555,690,366121.32,True,
+Base,bulky_share,0.3400056195770254,C,A,0.20168524055449852,8115,0.0,False,Annual service below target; Backlog exceeds limit
+Base,bulky_share,0.3400056195770254,C,B,0.9442938686754941,1231,157859.62,False,Annual service below target
+Base,bulky_share,0.3400056195770254,C,C,0.9599347648817613,822,145937.02,True,
+Base,bulky_share,0.3400056195770254,C,D,0.9433386401584282,844,369495.62,False,Annual service below target
+Base,bulky_share,0.3900056195770254,None,A,0.09532869956898225,11997,0.0,False,Annual service below target; Backlog exceeds limit
+Base,bulky_share,0.3900056195770254,None,B,0.9343455131440997,1269,160859.18,False,Annual service below target
+Base,bulky_share,0.3900056195770254,None,C,0.929546072302256,1094,149007.1,False,Annual service below target
+Base,bulky_share,0.3900056195770254,None,D,0.9085155127557955,1511,372698.54,False,Annual service below target
+Base,overtime_multiplier,0.7,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,overtime_multiplier,0.7,C,B,0.9475400924164175,1231,115941.99999999996,False,Annual service below target
+Base,overtime_multiplier,0.7,C,C,0.9760804566458277,690,142561.9,True,
+Base,overtime_multiplier,0.7,C,D,0.9715761270531589,690,366120.5,True,
+Base,overtime_multiplier,0.85,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,overtime_multiplier,0.85,C,B,0.9475400924164175,1231,135213.2499999999,False,Annual service below target
+Base,overtime_multiplier,0.85,C,C,0.9760804566458277,690,142561.9,True,
+Base,overtime_multiplier,0.85,C,D,0.9715761270531589,690,366120.5,True,
+Base,overtime_multiplier,1.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,overtime_multiplier,1.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,overtime_multiplier,1.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,overtime_multiplier,1.0,C,D,0.9715761270531589,690,366120.5,True,
+Base,overtime_multiplier,1.2,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,overtime_multiplier,1.2,C,B,0.9475400924164175,1231,180179.49999999985,False,Annual service below target
+Base,overtime_multiplier,1.2,C,C,0.9760804566458277,690,142561.9,True,
+Base,overtime_multiplier,1.2,C,D,0.9715761270531589,690,366120.5,True,
+Base,overtime_multiplier,1.5,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,overtime_multiplier,1.5,C,B,0.9475400924164175,1231,218722.0,False,Annual service below target
+Base,overtime_multiplier,1.5,C,C,0.9760804566458277,690,142561.9,True,
+Base,overtime_multiplier,1.5,C,D,0.9715761270531589,690,366120.5,True,
+Base,productivity,0.9,None,A,0.05132605909991069,15919,0.0,False,Annual service below target; Backlog exceeds limit
+Base,productivity,0.9,None,B,0.9187123830233371,1439,163801.34,False,Annual service below target
+Base,productivity,0.9,None,C,0.8938065468100804,1442,151896.78,False,Annual service below target
+Base,productivity,0.9,None,D,0.8582456412845105,2239,375914.58,False,Annual service below target; Backlog exceeds limit
+Base,productivity,0.95,C,A,0.13887314099328232,9795,0.0,False,Annual service below target; Backlog exceeds limit
+Base,productivity,0.95,C,B,0.9410709431910845,1231,159256.9,False,Annual service below target
+Base,productivity,0.95,C,C,0.9505766318487167,964,147334.3,True,
+Base,productivity,0.95,C,D,0.9266803867510581,1152,370892.9,False,Annual service below target
+Base,productivity,1.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,productivity,1.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,productivity,1.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,productivity,1.0,C,D,0.9715761270531589,690,366120.5,True,
+Base,productivity,1.05,C,A,0.8883081582728226,1940,0.0,False,Annual service below target; Backlog exceeds limit
+Base,productivity,1.05,C,B,0.9503048188560556,1231,152533.72,True,
+Base,productivity,1.05,C,C,0.9875742631926377,572,140611.12,True,
+Base,productivity,1.05,C,D,0.9906496330524599,572,364169.72,True,
+Base,productivity,1.1,C,A,0.9249252514270182,1588,0.0,False,Annual service below target
+Base,productivity,1.1,C,B,0.9530695452956937,1231,151903.14,True,
+Base,productivity,1.1,C,C,0.9937715994253097,454,139980.54,True,
+Base,productivity,1.1,C,D,0.9953403486972392,454,363539.14,True,
+Base,outsource_price,2.8875,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,outsource_price,2.8875,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,outsource_price,2.8875,C,C,0.9760804566458277,690,81892.9,True,
+Base,outsource_price,2.8875,C,D,0.9715761270531589,690,366120.5,True,
+Base,outsource_price,3.9375,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,outsource_price,3.9375,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,outsource_price,3.9375,C,C,0.9760804566458277,690,108856.9,True,
+Base,outsource_price,3.9375,C,D,0.9715761270531589,690,366120.5,True,
+Base,outsource_price,5.25,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,outsource_price,5.25,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,outsource_price,5.25,C,C,0.9760804566458277,690,142561.9,True,
+Base,outsource_price,5.25,C,D,0.9715761270531589,690,366120.5,True,
+Base,outsource_price,6.5625,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,outsource_price,6.5625,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,outsource_price,6.5625,C,C,0.9760804566458277,690,176266.9,True,
+Base,outsource_price,6.5625,C,D,0.9715761270531589,690,366120.5,True,
+Base,outsource_price,8.137500000000001,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,outsource_price,8.137500000000001,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,outsource_price,8.137500000000001,C,C,0.9760804566458277,690,216712.90000000005,True,
+Base,outsource_price,8.137500000000001,C,D,0.9715761270531589,690,366120.5,True,
+Base,outsource_cap,268.0,D,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,outsource_cap,268.0,D,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,outsource_cap,268.0,D,C,0.930112996544092,1146,85317.98,False,Annual service below target
+Base,outsource_cap,268.0,D,D,0.9715761270531589,690,366120.5,True,
+Base,outsource_cap,401.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,outsource_cap,401.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,outsource_cap,401.0,C,C,0.960369665670019,690,114068.14,True,
+Base,outsource_cap,401.0,C,D,0.9715761270531589,690,366120.5,True,
+Base,outsource_cap,535.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,outsource_cap,535.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,outsource_cap,535.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,outsource_cap,535.0,C,D,0.9715761270531589,690,366120.5,True,
+Base,outsource_cap,696.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,outsource_cap,696.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,outsource_cap,696.0,C,C,0.981275967848406,690,176796.94,True,
+Base,outsource_cap,696.0,C,D,0.9715761270531589,690,366120.5,True,
+Base,outsource_cap,856.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,outsource_cap,856.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,outsource_cap,856.0,C,C,0.9814002252164796,690,210819.34,True,
+Base,outsource_cap,856.0,C,D,0.9715761270531589,690,366120.5,True,
+Base,expansion_capex_multiplier,0.65,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_capex_multiplier,0.65,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_capex_multiplier,0.65,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_capex_multiplier,0.65,C,D,0.9715761270531589,690,302420.5,True,
+Base,expansion_capex_multiplier,0.85,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_capex_multiplier,0.85,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_capex_multiplier,0.85,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_capex_multiplier,0.85,C,D,0.9715761270531589,690,338820.5,True,
+Base,expansion_capex_multiplier,1.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_capex_multiplier,1.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_capex_multiplier,1.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_capex_multiplier,1.0,C,D,0.9715761270531589,690,366120.5,True,
+Base,expansion_capex_multiplier,1.2,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_capex_multiplier,1.2,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_capex_multiplier,1.2,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_capex_multiplier,1.2,C,D,0.9715761270531589,690,402520.5,True,
+Base,expansion_capex_multiplier,1.5,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_capex_multiplier,1.5,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_capex_multiplier,1.5,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_capex_multiplier,1.5,C,D,0.9715761270531589,690,457120.5,False,Cash exceeds budget
+Base,expansion_delay,1.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_delay,1.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_delay,1.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_delay,1.0,C,D,1.0,0,401463.5,True,
+Base,expansion_delay,2.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_delay,2.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_delay,2.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_delay,2.0,C,D,0.9946414010018251,690,397536.5,True,
+Base,expansion_delay,3.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_delay,3.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_delay,3.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_delay,3.0,C,D,0.989810895817963,690,393609.5,True,
+Base,expansion_delay,4.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_delay,4.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_delay,4.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_delay,4.0,C,D,0.9851900749427251,690,389682.5,True,
+Base,expansion_delay,6.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_delay,6.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_delay,6.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_delay,6.0,C,D,0.9782937910146391,690,381828.5,True,
+Base,expansion_delay,8.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_delay,8.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_delay,8.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_delay,8.0,C,D,0.9734555197452724,690,373974.5,True,
+Base,expansion_delay,10.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_delay,10.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_delay,10.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_delay,10.0,C,D,0.9715761270531589,690,366120.5,True,
+Base,expansion_delay,14.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_delay,14.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_delay,14.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_delay,14.0,C,D,0.9697433308740729,690,350412.5,True,
+Base,expansion_delay,18.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,expansion_delay,18.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,expansion_delay,18.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,expansion_delay,18.0,C,D,0.9654331534190191,690,334704.5,True,
+Base,implementation_shift,-2.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,implementation_shift,-2.0,C,B,0.9572942958101969,1231,160153.5,True,
+Base,implementation_shift,-2.0,C,C,0.9831553605405196,690,147762.0,True,
+Base,implementation_shift,-2.0,C,D,0.9734555197452724,690,373974.5,True,
+Base,implementation_shift,0.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,implementation_shift,0.0,C,B,0.9475400924164175,1231,154484.5,False,Annual service below target
+Base,implementation_shift,0.0,C,C,0.9760804566458277,690,142561.9,True,
+Base,implementation_shift,0.0,C,D,0.9715761270531589,690,366120.5,True,
+Base,implementation_shift,2.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,implementation_shift,2.0,C,B,0.9391294218149342,1231,148815.5,False,Annual service below target
+Base,implementation_shift,2.0,C,C,0.9701859977478352,690,137361.8,True,
+Base,implementation_shift,2.0,C,D,0.9707529219896711,690,358266.5,True,
+Base,implementation_shift,5.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,implementation_shift,5.0,C,B,0.9311847163437269,1231,140312.0,False,Annual service below target
+Base,implementation_shift,5.0,C,C,0.9662563584825069,690,129561.65,True,
+Base,implementation_shift,5.0,C,D,0.9689900205801266,690,346485.5,True,
+Base,implementation_shift,9.0,C,A,0.6385275501883275,4090,0.0,False,Annual service below target; Backlog exceeds limit
+Base,implementation_shift,9.0,C,B,0.9284821185881257,1231,128974.0,False,Annual service below target
+Base,implementation_shift,9.0,C,C,0.964423562303421,690,119161.45,True,
+Base,implementation_shift,9.0,C,D,0.964773036151128,690,330777.5,True,
+High,demand_multiplier,0.8,C,A,0.9392200542616173,1065,0.0,False,Annual service below target
+High,demand_multiplier,0.8,C,B,0.9865126075914257,505,151708.8,True,
+High,demand_multiplier,0.8,C,C,0.9923981727877123,505,139786.2,True,
+High,demand_multiplier,0.8,C,D,0.9923981727877123,505,363344.8,True,
+High,demand_multiplier,0.8200000000000001,C,A,0.9154278079388435,1407,0.0,False,Annual service below target
+High,demand_multiplier,0.8200000000000001,C,B,0.9804826898033048,558,152119.62,True,
+High,demand_multiplier,0.8200000000000001,C,C,0.9896071168839955,558,140197.02,True,
+High,demand_multiplier,0.8200000000000001,C,D,0.9896071168839955,558,363755.62,True,
+High,demand_multiplier,0.8400000000000001,C,A,0.8440977381542017,2089,0.0,False,Annual service below target
+High,demand_multiplier,0.8400000000000001,C,B,0.9734191844147267,707,152771.52,True,
+High,demand_multiplier,0.8400000000000001,C,C,0.9855291398382038,610,140848.92,True,
+High,demand_multiplier,0.8400000000000001,C,D,0.9845550602608553,610,364407.52,True,
+High,demand_multiplier,0.86,C,A,0.6796103979874863,3521,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,0.86,C,B,0.9640392182158292,904,154018.74,True,
+High,demand_multiplier,0.86,C,C,0.9797377926852867,662,142096.14,True,
+High,demand_multiplier,0.86,C,D,0.9728117138618332,662,365654.74,True,
+High,demand_multiplier,0.88,C,A,0.31657578718441703,6293,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,0.88,C,B,0.9527768147004129,1102,156336.88,True,
+High,demand_multiplier,0.88,C,C,0.9700806883726795,719,144414.28,True,
+High,demand_multiplier,0.88,C,D,0.9548255429129763,719,367972.88,True,
+High,demand_multiplier,0.9,C,A,0.16687725353631852,9127,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,0.9,C,B,0.9391737803938488,1301,158637.8,False,Annual service below target
+High,demand_multiplier,0.9,C,C,0.953118740176893,875,146782.44,True,
+High,demand_multiplier,0.9,C,D,0.935937933372369,985,370341.04,False,Annual service below target
+High,demand_multiplier,0.92,None,A,0.10438885413447696,12002,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,0.92,None,B,0.9233702902537742,1498,160642.7,False,Annual service below target
+High,demand_multiplier,0.92,None,C,0.9303797945386163,1079,149017.76,False,Annual service below target
+High,demand_multiplier,0.92,None,D,0.9141750265682824,1454,372702.64,False,Annual service below target
+High,demand_multiplier,0.9400000000000001,None,A,0.07301510021318816,14891,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,0.9400000000000001,None,B,0.9064111359461792,1756,162639.4,False,Annual service below target
+High,demand_multiplier,0.9400000000000001,None,C,0.9021842565339588,1289,150971.0,False,Annual service below target
+High,demand_multiplier,0.9400000000000001,None,D,0.8881905562809362,1926,375071.62,False,Annual service below target
+High,demand_multiplier,0.96,None,A,0.054093292691735406,17772,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,0.96,None,B,0.8859916501740751,2084,164591.0,False,Annual service below target
+High,demand_multiplier,0.96,None,C,0.8677318232379412,1518,152911.12,False,Annual service below target
+High,demand_multiplier,0.96,None,D,0.857569016078471,2398,377434.04,False,Annual service below target
+High,demand_multiplier,0.98,None,A,0.04229756884498911,20655,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,0.98,None,B,0.8616449211785017,2493,166504.88,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,0.98,None,C,0.8018353946735347,1998,154789.74,False,Annual service below target
+High,demand_multiplier,0.98,None,D,0.8217105821753036,2867,379798.1,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.0,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.0,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.02,None,A,0.030055202044923044,26425,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.02,None,B,0.7909664436830369,3713,170052.2,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.02,None,C,0.14907951269918965,6711,155532.66,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.02,None,D,0.7303801598955784,3812,384529.5,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.04,None,A,0.02604979264178368,29304,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.04,None,B,0.7405955381312425,4654,171577.4,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.04,None,C,0.05211292021709272,9582,155515.44,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.04,None,D,0.662432825272366,4281,386489.3,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.06,None,A,0.023438675449900893,32189,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.06,None,B,0.5932608084151583,6028,172772.14,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.06,None,C,0.027402905793925438,12426,155508.06,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.06,None,D,0.5780449671937044,4751,388394.16,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.08,None,A,0.020969367772919596,35068,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.08,None,B,0.2776547181077489,8859,172766.4,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.08,None,C,0.020969367772919596,15310,155503.96,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.08,None,D,0.4679263696541274,5224,390282.62,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.1,None,A,0.019150639510328613,37962,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.1,None,B,0.1304046344799763,11692,172772.14,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.1,None,C,0.019150639510328613,18169,155532.66,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.1,None,D,0.21114241948599632,5696,391244.48,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.12,None,A,0.017842991579990093,40853,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.12,None,B,0.0853949975235265,14571,172776.24,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.12,None,C,0.017842991579990093,21090,155508.06,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.12,None,D,0.017842991579990093,6411,391245.3,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.1400000000000001,None,A,0.01656883914722788,43736,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.1400000000000001,None,B,0.05564307654876677,17462,172769.68,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.1400000000000001,None,C,0.01656883914722788,23971,155509.7,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.1400000000000001,None,D,0.01656883914722788,9244,391242.02,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.16,None,A,0.01535675003586629,46618,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.16,None,B,0.037019989479221464,20345,172768.86,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.16,None,C,0.01535675003586629,26821,155535.94,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.16,None,D,0.01535675003586629,12067,391246.12,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.18,None,A,0.014167851728231104,49503,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.18,None,B,0.026443522512252165,23227,172771.32,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.18,None,C,0.014167851728231104,29740,155508.06,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.18,None,D,0.014167851728231104,14899,391245.3,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.2,None,A,0.013538578882590531,52391,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.2,None,B,0.02051299830695535,26114,172772.14,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.2,None,C,0.013538578882590531,32624,155511.34,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.2,None,D,0.013538578882590531,17776,391245.3,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.22,None,A,0.013015726862982477,55270,0.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.22,None,B,0.017437663762283947,28998,172768.04,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.22,None,C,0.013015726862982477,35490,155522.0,False,Annual service below target; Backlog exceeds limit
+High,demand_multiplier,1.22,None,D,0.013015726862982477,20657,391243.66,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.24000955951503108,None,A,0.08836867433120224,14983,0.0,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.24000955951503108,None,B,0.8489050993662196,2937,161422.52,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.24000955951503108,None,C,0.9024643931934486,1389,150954.6,False,Annual service below target
+High,bulky_share,0.24000955951503108,None,D,0.9004326903074598,1792,375147.06,False,Annual service below target
+High,bulky_share,0.2900095595150311,None,A,0.05083417698697769,19417,0.0,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.2900095595150311,None,B,0.8440720041050106,2937,165058.4,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.2900095595150311,None,C,0.8513112457875103,1816,154005.0,False,Annual service below target
+High,bulky_share,0.2900095595150311,None,D,0.8481631464351589,2595,378782.94,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.3400095595150311,None,A,0.03502433882979461,23542,0.0,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.3400095595150311,None,B,0.8325474641851692,2951,168404.82,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.3400095595150311,None,C,0.47504403178609567,3907,155508.06,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.3400095595150311,None,D,0.7810406756625571,3340,382165.44,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.3900095595150311,None,A,0.026855922448583355,27451,0.0,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.3900095595150311,None,B,0.7745017820738624,3666,170907.46,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.3900095595150311,None,C,0.0638980958852816,8561,154825.0,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.3900095595150311,None,D,0.6796843579680197,4037,385157.62,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.44000955951503107,None,A,0.02204362960600219,31254,0.0,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.44000955951503107,None,B,0.4144881911603589,6206,171854.56,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.44000955951503107,None,C,0.02261222904849737,12976,154290.36,False,Annual service below target; Backlog exceeds limit
+High,bulky_share,0.44000955951503107,None,D,0.502544829212143,4685,387494.62,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,0.7,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,0.7,None,B,0.8325474641851692,2951,129860.67999999996,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,0.7,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,0.7,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,0.85,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,0.85,None,B,0.8325474641851692,2951,149131.9299999999,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,0.85,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,0.85,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,1.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,1.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,1.0,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,1.0,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,1.2,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,1.2,None,B,0.8325474641851692,2951,194098.17999999985,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,1.2,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,1.2,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,1.5,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,1.5,None,B,0.8325474641851692,2951,232640.68,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,1.5,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,overtime_multiplier,1.5,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,productivity,0.9,None,A,0.016960905321258685,35316,0.0,False,Annual service below target; Backlog exceeds limit
+High,productivity,0.9,None,B,0.09983080699515998,10196,171848.0,False,Annual service below target; Backlog exceeds limit
+High,productivity,0.9,None,C,0.016960905321258685,15821,155288.3,False,Annual service below target; Backlog exceeds limit
+High,productivity,0.9,None,D,0.07403580789659811,5435,388408.1,False,Annual service below target; Backlog exceeds limit
+High,productivity,0.95,None,A,0.02337498439818603,29342,0.0,False,Annual service below target; Backlog exceeds limit
+High,productivity,0.95,None,B,0.7295269530004022,4126,172052.18,False,Annual service below target; Backlog exceeds limit
+High,productivity,0.95,None,C,0.035128350922933975,9744,155383.42,False,Annual service below target; Backlog exceeds limit
+High,productivity,0.95,None,D,0.6219923169733867,4387,386463.88,False,Annual service below target; Backlog exceeds limit
+High,productivity,1.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,productivity,1.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,productivity,1.0,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,productivity,1.0,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,productivity,1.05,None,A,0.06249739969767151,17924,0.0,False,Annual service below target; Backlog exceeds limit
+High,productivity,1.05,None,B,0.8470051451315407,2937,163834.14,False,Annual service below target; Backlog exceeds limit
+High,productivity,1.05,None,C,0.8685217801323034,1725,152883.24,False,Annual service below target
+High,productivity,1.05,None,D,0.8699571470176266,2293,377558.68,False,Annual service below target
+High,productivity,1.1,None,A,0.13687298043185822,12305,0.0,False,Annual service below target; Backlog exceeds limit
+High,productivity,1.1,None,B,0.8530170441149958,2937,159226.56,False,Annual service below target; Backlog exceeds limit
+High,productivity,1.1,None,C,0.9183297044669727,1313,148887.38,False,Annual service below target
+High,productivity,1.1,None,D,0.9277670683844842,1246,372951.1,False,Annual service below target
+High,outsource_price,2.8875,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,2.8875,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,2.8875,None,C,0.4751688462978629,3904,94839.88,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,2.8875,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,3.9375,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,3.9375,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,3.9375,None,C,0.4751688462978629,3904,121803.88,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,3.9375,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,5.25,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,5.25,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,5.25,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,5.25,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,6.5625,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,6.5625,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,6.5625,None,C,0.4751688462978629,3904,189213.88,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,6.5625,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,8.137500000000001,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,8.137500000000001,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,8.137500000000001,None,C,0.4751688462978629,3904,229659.88000000006,False,Annual service below target; Backlog exceeds limit
+High,outsource_price,8.137500000000001,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,268.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,268.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,268.0,None,C,0.048282413635291996,13564,90707.84,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,268.0,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,401.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,401.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,401.0,None,C,0.09272331396397021,8740,122974.98,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,401.0,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,535.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,535.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,535.0,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,535.0,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,696.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,696.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,696.0,None,C,0.847864978434826,1914,191883.3,False,Annual service below target
+High,outsource_cap,696.0,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,856.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,856.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,outsource_cap,856.0,None,C,0.9027833636124093,1914,226754.4,False,Annual service below target
+High,outsource_cap,856.0,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,0.65,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,0.65,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,0.65,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,0.65,None,D,0.7810614780811849,3339,318463.8,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,0.85,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,0.85,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,0.85,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,0.85,None,D,0.7810614780811849,3339,354863.8,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,1.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,1.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,1.0,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,1.0,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,1.2,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,1.2,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,1.2,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,1.2,None,D,0.7810614780811849,3339,418563.8,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,1.5,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,1.5,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,1.5,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_capex_multiplier,1.5,None,D,0.7810614780811849,3339,473163.8,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,1.0,D,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,1.0,D,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,1.0,D,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,1.0,D,D,0.9870054224971223,575,417506.8,True,
+High,expansion_delay,2.0,D,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,2.0,D,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,2.0,D,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,2.0,D,D,0.9785527063946635,1026,413579.8,True,
+High,expansion_delay,3.0,D,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,3.0,D,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,3.0,D,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,3.0,D,D,0.965738416519894,1320,409652.8,True,
+High,expansion_delay,4.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,4.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,4.0,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,4.0,None,D,0.9474045515691958,1656,405725.8,False,Annual service below target
+High,expansion_delay,6.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,6.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,6.0,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,6.0,None,D,0.9100295394344515,2193,397871.8,False,Annual service below target
+High,expansion_delay,8.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,8.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,8.0,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,8.0,None,D,0.8438847823373598,2795,390017.8,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,10.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,10.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,10.0,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,10.0,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,14.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,14.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,14.0,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,14.0,None,D,0.6389046833178471,4815,366455.8,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,18.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,18.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,18.0,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,expansion_delay,18.0,None,D,0.5099712926622936,6259,350747.8,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,-2.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,-2.0,None,B,0.8591468234706755,2951,174072.18,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,-2.0,None,C,0.7314615779327943,3111,161367.44,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,-2.0,None,D,0.8438847823373598,2795,390017.8,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,0.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,0.0,None,B,0.8325474641851692,2951,168403.18,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,0.0,None,C,0.4751688462978629,3904,155508.88,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,0.0,None,D,0.7810614780811849,3339,382163.8,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,2.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,2.0,None,B,0.7857697588306267,2951,162734.18,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,2.0,None,C,0.24036501310552374,4732,149638.02,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,2.0,None,D,0.7131623836798092,4022,374309.8,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,5.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,5.0,None,B,0.6292662293535995,2951,154230.68,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,5.0,None,C,0.03502433882979461,5935,140858.79,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,5.0,None,D,0.6118060659852719,5203,362528.8,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,9.0,None,A,0.03502433882979461,23540,0.0,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,9.0,None,B,0.3665386162231129,4022,142819.7,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,9.0,None,C,0.03502433882979461,7565,129114.61,False,Annual service below target; Backlog exceeds limit
+High,implementation_shift,9.0,None,D,0.48212378825911495,6587,346820.8,False,Annual service below target; Backlog exceeds limit
