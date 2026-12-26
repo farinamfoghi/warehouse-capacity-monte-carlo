@@ -55,4 +55,4 @@ Original public synthetic benchmark archive: [BrightDock data](https://reasonand
 ## Licensing
 Original executable code owned by Farinam Foghi is available under the [MIT license](LICENSE). The owner has designated the original synthetic CSV data under [CC0 1.0](DATA-LICENSE.md). Third-party software, trademarks, external assets and prose are not covered by these grants.
 
-[Interactive case study](https://reasonandresult.com/case-studies/brightdock-warehouse-capacity/) · [Farinam Lab](https://pypi.org/project/farinam-lab/) · The Kaggle dataset and notebook are not yet published.
+[Interactive case study](https://reasonandresult.com/case-studies/brightdock-warehouse-capacity/) · [Farinam Lab](https://pypi.org/project/farinam-lab/) · [Kaggle dataset](https://www.kaggle.com/datasets/farinamfoghi/warehouse-capacity-monte-carlo) · [Kaggle notebook](https://www.kaggle.com/code/farinamfoghi/brightdock-warehouse-capacity-monte-carlo-risk)
